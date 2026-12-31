@@ -1,0 +1,76 @@
+{
+  "budget": {
+    "p95_ms": 80,
+    "error_pct": 1
+  },
+  "delay_ms": 20,
+  "timeout_ms": 60,
+  "results": [
+    {
+      "slots": 4,
+      "clients": 4,
+      "requests": 400,
+      "rejected": 0,
+      "p50": 22,
+      "p95": 24,
+      "p99": 25,
+      "goodput": 178.9,
+      "passed": true
+    },
+    {
+      "slots": 4,
+      "clients": 12,
+      "requests": 400,
+      "rejected": 0,
+      "p50": 61,
+      "p95": 62,
+      "p99": 63,
+      "goodput": 194.0,
+      "passed": true
+    },
+    {
+      "slots": 4,
+      "clients": 32,
+      "requests": 400,
+      "rejected": 226,
+      "p50": 63,
+      "p95": 82,
+      "p99": 83,
+      "goodput": 188.7,
+      "passed": false
+    },
+    {
+      "slots": 12,
+      "clients": 4,
+      "requests": 400,
+      "rejected": 0,
+      "p50": 23,
+      "p95": 25,
+      "p99": 27,
+      "goodput": 173.3,
+      "passed": true
+    },
+    {
+      "slots": 12,
+      "clients": 12,
+      "requests": 400,
+      "rejected": 0,
+      "p50": 22,
+      "p95": 24,
+      "p99": 25,
+      "goodput": 520.2,
+      "passed": true
+    },
+    {
+      "slots": 12,
+      "clients": 32,
+      "requests": 400,
+      "rejected": 0,
+      "p50": 61,
+      "p95": 66,
+      "p99": 68,
+      "goodput": 550.2,
+      "passed": true
+    }
+  ]
+}

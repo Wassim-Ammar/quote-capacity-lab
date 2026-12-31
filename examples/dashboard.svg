@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 448" role="img">
+<title>Quote capacity by downstream slots and concurrent clients</title>
+<rect width="100%" height="100%" fill="#101d31" rx="12"/>
+<g font-family="sans-serif" font-size="15" fill="#eef4fa">
+<text x="26" y="40" font-size="25" fill="#eef4fa">Quote service  /  load test</text>
+<text x="26" y="68" font-size="15" fill="#b9cbdf">Service delay 20 ms    ·    admission timeout 60 ms    ·    p95 budget 80 ms    ·    error budget 1%</text>
+<text x="26" y="110" font-size="13" fill="#a5bed9">SLOTS</text>
+<text x="112" y="110" font-size="13" fill="#a5bed9">CLIENTS</text>
+<text x="230" y="110" font-size="13" fill="#a5bed9">P95 LATENCY</text>
+<text x="610" y="110" font-size="13" fill="#a5bed9">OK / SEC</text>
+<text x="716" y="110" font-size="13" fill="#a5bed9">HTTP 503</text>
+<text x="820" y="110" font-size="13" fill="#a5bed9">GATE</text>
+<text x="26" y="148" font-size="17" fill="#eef4fa">4</text>
+<text x="112" y="148" font-size="17" fill="#eef4fa">4</text>
+<rect x="230" y="134" width="89.26829268292684" height="16" rx="3" fill="#52dec2"/>
+<text x="328.2682926829268" y="148" font-size="15" fill="#eef4fa">24 ms</text>
+<text x="610" y="148" font-size="15" fill="#eef4fa">178.9</text>
+<text x="716" y="148" font-size="15" fill="#eef4fa">0/400</text>
+<text x="820" y="148" font-size="15" fill="#52dec2">PASS</text>
+<text x="26" y="196" font-size="17" fill="#eef4fa">4</text>
+<text x="112" y="196" font-size="17" fill="#eef4fa">12</text>
+<rect x="230" y="182" width="230.609756097561" height="16" rx="3" fill="#52dec2"/>
+<text x="469.609756097561" y="196" font-size="15" fill="#eef4fa">62 ms</text>
+<text x="610" y="196" font-size="15" fill="#eef4fa">194.0</text>
+<text x="716" y="196" font-size="15" fill="#eef4fa">0/400</text>
+<text x="820" y="196" font-size="15" fill="#52dec2">PASS</text>
+<text x="26" y="244" font-size="17" fill="#eef4fa">4</text>
+<text x="112" y="244" font-size="17" fill="#eef4fa">32</text>
+<rect x="230" y="230" width="305.0" height="16" rx="3" fill="#ffac78"/>
+<text x="544.0" y="244" font-size="15" fill="#eef4fa">82 ms</text>
+<text x="610" y="244" font-size="15" fill="#eef4fa">188.7</text>
+<text x="716" y="244" font-size="15" fill="#eef4fa">226/400</text>
+<text x="820" y="244" font-size="15" fill="#ffac78">FAIL</text>
+<text x="26" y="292" font-size="17" fill="#eef4fa">12</text>
+<text x="112" y="292" font-size="17" fill="#eef4fa">4</text>
+<rect x="230" y="278" width="92.98780487804879" height="16" rx="3" fill="#52dec2"/>
+<text x="331.9878048780488" y="292" font-size="15" fill="#eef4fa">25 ms</text>
+<text x="610" y="292" font-size="15" fill="#eef4fa">173.3</text>
+<text x="716" y="292" font-size="15" fill="#eef4fa">0/400</text>
+<text x="820" y="292" font-size="15" fill="#52dec2">PASS</text>
+<text x="26" y="340" font-size="17" fill="#eef4fa">12</text>
+<text x="112" y="340" font-size="17" fill="#eef4fa">12</text>
+<rect x="230" y="326" width="89.26829268292684" height="16" rx="3" fill="#52dec2"/>
+<text x="328.2682926829268" y="340" font-size="15" fill="#eef4fa">24 ms</text>
+<text x="610" y="340" font-size="15" fill="#eef4fa">520.2</text>
+<text x="716" y="340" font-size="15" fill="#eef4fa">0/400</text>
+<text x="820" y="340" font-size="15" fill="#52dec2">PASS</text>
+<text x="26" y="388" font-size="17" fill="#eef4fa">12</text>
+<text x="112" y="388" font-size="17" fill="#eef4fa">32</text>
+<rect x="230" y="374" width="245.4878048780488" height="16" rx="3" fill="#52dec2"/>
+<text x="484.4878048780488" y="388" font-size="15" fill="#eef4fa">66 ms</text>
+<text x="610" y="388" font-size="15" fill="#eef4fa">550.2</text>
+<text x="716" y="388" font-size="15" fill="#eef4fa">0/400</text>
+<text x="820" y="388" font-size="15" fill="#52dec2">PASS</text>
+<path d="M527.560975609756 118 V415" stroke="#f2f7ff" stroke-dasharray="4 4"/>
+</g></svg>
